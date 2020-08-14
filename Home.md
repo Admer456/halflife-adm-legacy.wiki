@@ -9,5 +9,5 @@ Tutorials, guides:
 - Custom entities for programmers (N/A) - tutorials explaining how to use certain ADM-specific classes and functionality to achieve cool stuff, which otherwise wouldn't really fit ADM or HL
   
 Reference documentation:
-- Entity guides (N/A) - all about ADM entities: how they behave, what they do, and their known bugs
+- [Entity guides](https://github.com/Admer456/halflife-ADM/wiki/Entity-guides) - all about ADM entities: how they behave, what they do, and their known bugs
 - C++ API reference (N/A) - all about HL SDK classes, structs, functions and ADM ones
