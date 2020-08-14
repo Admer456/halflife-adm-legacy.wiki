@@ -14,4 +14,4 @@ Reference documentation:
 - C++ API reference (N/A) - all about HL SDK classes, structs, functions and ADM ones
 
 Other stuff:
-- Plans
+- [Plans and versioning](https://github.com/Admer456/halflife-ADM/wiki/Plans-and-versioning)
