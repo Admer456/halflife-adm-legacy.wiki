@@ -1,1 +1,1 @@
-This wiki is a heavy WiP! It's gonna take a good while
+This wiki is a heavy WiP! It's gonna take a good while to reach completion
