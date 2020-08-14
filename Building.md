@@ -6,7 +6,8 @@ Building for Windows is easy:
 3) Build "Client" and "Game"
 4) Copy-paste cl_dlls and dlls folders from bin/Debug or bin/Release to your mod folder
 
-Albeit untested, VS2019 should work fine on the VS2017 projects, even with the latest toolset.
+Albeit untested, VS2019 should work fine on the VS2017 projects, even with the latest toolset.  
+Since this is based on HL SDK 2.4, older GoldSRC builds and WON Half-Life are **not** supported!  
 
 There are several dependencies which are bundled with ADM, so you don't need to download them separately.  
 However, you must agree and comply with their licences:   
