@@ -1,3 +1,4 @@
+Current page: [Entity guides](https://github.com/Admer456/halflife-ADM/wiki/Entity-guides) -> env_sky2d  
 A simple sky entity. At its core, it renders a skybox and can be used to dynamically switch the current sky in-game.  
 
 ![](https://i.imgur.com/i6McSKs.jpg)
