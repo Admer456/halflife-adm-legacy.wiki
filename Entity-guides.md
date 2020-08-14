@@ -9,7 +9,7 @@ Original Half-Life entities are well-covered by TWHL's Wiki and behave the same 
 
 ## env
 - env_viewsway
-- env_sky2d
+- [env_sky2d](https://github.com/Admer456/halflife-ADM/wiki/env_sky2d)
 
 ## filter
 - filter_date_hms
