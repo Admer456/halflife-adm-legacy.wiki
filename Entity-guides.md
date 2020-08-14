@@ -14,6 +14,7 @@ Original Half-Life entities are well-covered by TWHL's Wiki and behave the same 
 ## filter
 - filter_date_hms
 - filter_date_ymd
+- filter_difficulty
 
 ## func
 - func_lag
@@ -27,6 +28,11 @@ Original Half-Life entities are well-covered by TWHL's Wiki and behave the same 
 - trigger_timer
 
 ## util
-- util_kv_operator
 - util_con_printer
+- util_kv_operator
 - util_servercommand
+
+## veh
+- veh_base
+- veh_basep
+- veh_proto_ms
