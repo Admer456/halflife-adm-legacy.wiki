@@ -9,6 +9,21 @@ Patches are incremented when smaller features, bugfixes or small tweaks occur.
 
 If a major increments, then patches reset to 0. Similarly, when a milestone increments, majors and patches reset to 0.
 
+## Alpha, beta, release candidate, final
+There can exist suffixes to versions as well, such as alpha, beta and release candidate.    
+**Alpha** means that new features are being developed, so there will very likely be bugs.    
+**Beta** means that new features have been added, but now it's bug-hunting season.  
+**Release candidate** means that there shouldn't be bugs and it's ready to be released.  
+If there is no prefix, then it's **final**. 
+ 
+Generally, patches can only increment on release candidate and final versions.
+
+Examples:
+- v0.1.0A - the first released version of ADM, some features are still in development
+- v0.1.0B
+- v1.2.0RC - release candidate for 1.2.0
+- v1.2.0 - 1.2.0 final
+
 ## **Plans:**
 
 - **v0.2.x**
