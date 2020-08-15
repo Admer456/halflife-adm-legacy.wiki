@@ -26,21 +26,25 @@ Examples:
 
 ## **Plans:**
 
-- **v0.2.x**
-  - Vehicle system: seats, cars, boats and a helicopter, all destroyable
-  - Sound system: music playback, a couple of audio entities, and a soundcache implementation
+- **v0.1.x**
+  - Vehicle system: some chairs, couches and a prototype car
+  - Sound system: music playback, a couple of audio entities
   - Physics: brush-based physicalised objects, with map collision and player collision
-  - Entities: PostActivate() and some other additional entity methods
+  - Entities: PostActivate(), PostSpawn(), OnClientJoin() and some other additional entity methods
 
-- **v0.5.x**
+- **v0.2.x**
   - Vehicle system: airplanes, space ships, submarines, bikes
   - Sound system: sound-emitting functions on the clientside to call FMOD instead of MSS
   - SDK: attempt to document certain things, and clean up some other things
   - Utilities: additions to the Vector class, and classes for quaternions and matrices
 
+- **v0.5.x**
+  - Scripting: the start of a C# script host
+  - SDK: clientside components system, complete overhaul of the HUD system
+
 - **v1.x.x**
   - AI: extend abilities of certain NPCs, new AI base class
-  - Computer system: basic terminal with a small set of commands
   - Entities: Extended Entity Lists, which will allow for entity I/O, clientside entity spawning, and more
   - Sound system: most serverside sound emits to call FMOD instead of MSS
+  - Scripting: more feature-complete C# scripting API with support for making custom entities, monsters and weapons
   - Rendering: gait sequences for monsters
