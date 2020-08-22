@@ -16,11 +16,13 @@ There can exist suffixes to versions as well, such as alpha, beta and release ca
 **Release candidate** means that there shouldn't be bugs and it's ready to be released.  
 If there is no prefix, then it's **final**. 
  
-Generally, patches can only increment on release candidate and final versions.
+Alpha, beta and release candidates typically have a number on the right, which indicates the release number. There can be multiple alphas and betas.   
+
+Generally, patches can only increment on the final versions.
 
 Examples:
-- v0.1.0A - the first released version of ADM, some features are still in development
-- v0.1.0B
+- v0.1.0A1 - the first released version of ADM, some features are still in development
+- v0.1.0B2 - the 2nd beta
 - v1.2.0RC - release candidate for 1.2.0
 - v1.2.0 - 1.2.0 final
 
