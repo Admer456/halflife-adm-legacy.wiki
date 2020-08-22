@@ -28,7 +28,7 @@ Original Half-Life entities are well-covered by TWHL's Wiki and behave the same 
 - trigger_timer
 
 ## util
-- util_con_printer
+- util_consoleprinter
 - util_kv_operator
 - util_servercommand
 
