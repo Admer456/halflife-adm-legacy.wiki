@@ -1,7 +1,7 @@
 Welcome to the halflife-ADM wiki!  
 This wiki will serve as a documentation of all things ADM-related. Currently, it is under construction.
 
-**Note: Since school has started in Bosnia, you won't be seeing active commits from me (Admer456) for quite some time.**
+**Note: Since school has started in Bosnia, you won't be seeing active commits from me (Admer456) for quite some time, likely until late May 2021.**
 
 For the programmers who are new to Half-Life programming:
 - [HL SDK programming overview on The Whole Half-Life](https://twhl.info/wiki/page/Half-Life_Programming_-_Getting_Started)  
